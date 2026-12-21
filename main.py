@@ -1,6 +1,15 @@
 from src.image import set_pixel, display_image, flatten_image
 from src.neuron import initialize_weights, forward, relu_derivative
 from src.training import train_neuron, calculate_loss
+import matplotlib.pyplot as plt
+from src.dataset import load_mnist
+
+x_train, y_train, x_test, y_test = load_mnist()
+
+print("Correct label:", y_train[0])
+
+plt.imshow(x_train[0], cmap="gray")
+plt.show()
 
 def main():
     #userinput

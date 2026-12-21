@@ -1,2 +1,2 @@
-# Phase 1 uses the Python standard library only.
-# Add NumPy and visualization dependencies when they are introduced.
+numpy
+matplotlib
